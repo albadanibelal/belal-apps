@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spotify sign-in — Baloot VR</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 44rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.65; color: #1a1a2e; }
+  h1 { font-size: 1.6rem; }
+  .meta { color: #555; font-size: .92rem; }
+  #code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1.05rem; word-break: break-all; background: #f2f2f5; border: 1px solid #d8d8de; border-radius: .5rem; padding: 1rem; }
+  button { font-size: 1rem; padding: .6rem 1.2rem; border-radius: .5rem; border: 1px solid #1a1a2e; background: #1a1a2e; color: #fff; cursor: pointer; }
+  .err { color: #a00; }
+</style>
+</head>
+<body>
+<h1>Spotify sign-in — Baloot VR</h1>
+<p class="meta">Developer: Al-Badani &middot; Contact: albadanibelal@gmail.com</p>
+
+<div id="ok" hidden>
+  <p><strong>You're signed in to Spotify.</strong> Now type this code into
+  the game: open <strong>MUSIC</strong>, tap the <strong>SPOTIFY</strong> tab,
+  then tap <strong>Enter code</strong> and type the code below.</p>
+  <p id="code"></p>
+  <p><button id="copy" type="button">Copy code</button> <span id="copied"></span></p>
+  <p class="meta">The code works once and expires in a few minutes. If the
+  game says the code is wrong or expired, start again from the game's
+  <strong>Connect on phone</strong> button. Baloot VR never sees your
+  Spotify password — this page only shows the one-time code Spotify
+  sent back, and nothing is stored here.</p>
+</div>
+
+<div id="bad" hidden>
+  <p class="err"><strong>Spotify sign-in didn't finish.</strong></p>
+  <p id="errmsg"></p>
+  <p>Go back to the game and try <strong>Connect on phone</strong> again,
+  or use <strong>Connect Spotify</strong> to sign in from the headset
+  browser instead.</p>
+</div>
+
+<div id="none" hidden>
+  <p>This page is the return address for Baloot VR's Spotify sign-in.
+  If you opened it directly, there is no code to show — start from the
+  game's MUSIC panel, SPOTIFY tab, <strong>Connect on phone</strong>.</p>
+</div>
+
+<script>
+  var q = new URLSearchParams(location.search);
+  var code = q.get("code");
+  var err = q.get("error");
+  if (code) {
+    document.getElementById("ok").hidden = false;
+    document.getElementById("code").textContent = code;
+    document.getElementById("copy").addEventListener("click", function () {
+      var done = function () { document.getElementById("copied").textContent = "Copied."; };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(done, done);
+      } else { done(); }
+    });
+  } else if (err) {
+    document.getElementById("bad").hidden = false;
+    document.getElementById("errmsg").textContent = "Spotify said: " + err;
+  } else {
+    document.getElementById("none").hidden = false;
+  }
+</script>
+</body>
+</html>
