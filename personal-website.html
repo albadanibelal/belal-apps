@@ -11,6 +11,14 @@
   <title>Belal Al-Badani</title>
   <style>
     :root {
+      /* Belal design spec (Dec 23, 2026): Apple HIG primary; ONE spacing scale
+         4/8/12/16/20/24/32/40/48/64; targets >=48px; body 17px; min text 11px;
+         contrast >=4.5:1; radius 8 controls / 12 cards / 16 sheets / pill chips. */
+      --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+      --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px;
+      --space-12: 48px; --space-16: 64px;
+      --radius-control: 8px; --radius-card: 12px; --radius-sheet: 16px;
+      --target-min: 48px; --content-max: 1200px;
       color-scheme: light dark;
       --canvas: #f2f2f7;
       --surface: rgba(255, 255, 255, .72);
@@ -18,7 +26,7 @@
       --raised: rgba(255, 255, 255, .88);
       --ink: #111114;
       --muted: #65656c;
-      --tertiary: #8e8e93;
+      --tertiary: #636368;
       --line: rgba(60, 60, 67, .14);
       --line-strong: rgba(60, 60, 67, .24);
       --blue: #007aff;
@@ -39,7 +47,7 @@
         --raised: rgba(44, 44, 46, .84);
         --ink: #f5f5f7;
         --muted: #aeaeb2;
-        --tertiary: #8e8e93;
+        --tertiary: #a1a1a8;
         --line: rgba(255, 255, 255, .11);
         --line-strong: rgba(255, 255, 255, .2);
         --blue: #0a84ff;
@@ -64,6 +72,7 @@
         var(--canvas);
       color: var(--ink);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", sans-serif;
+      font-size: 1.0625rem; /* Body 17 */
       line-height: 1.45;
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
@@ -80,16 +89,16 @@
       min-height: min(760px, 88vh);
       display: grid;
       grid-template-columns: minmax(0, 1.08fr) minmax(320px, .92fr);
-      gap: clamp(42px, 7vw, 88px);
+      gap: clamp(40px, 7vw, 64px);
       align-items: center;
-      padding: 70px 0 86px;
+      padding: 64px 0 64px;
     }
     .status {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
+      gap: 8px;
       margin-bottom: 24px;
-      padding: 7px 12px 7px 10px;
+      padding: 8px 12px 8px 8px;
       border: 1px solid var(--line);
       border-radius: 999px;
       background: var(--surface);
@@ -119,7 +128,7 @@
     }
     .intro {
       max-width: 630px;
-      margin-bottom: 34px;
+      margin-bottom: 32px;
       color: var(--muted);
       font-size: clamp(1.12rem, 2vw, 1.42rem);
       line-height: 1.5;
@@ -132,10 +141,10 @@
       justify-content: center;
       gap: 8px;
       min-height: 50px;
-      padding: 12px 21px;
+      padding: 12px 20px;
       border: 1px solid transparent;
       border-radius: 999px;
-      background: var(--blue);
+      background: var(--blue-deep);
       color: #fff;
       box-shadow: 0 8px 24px rgba(0, 122, 255, .22), inset 0 1px 0 rgba(255, 255, 255, .22);
       text-decoration: none;
@@ -215,7 +224,7 @@
     }
     .panel-number {
       display: block;
-      margin-bottom: 5px;
+      margin-bottom: 4px;
       font-size: 2.45rem;
       font-weight: 680;
       line-height: 1;
@@ -224,18 +233,18 @@
     .panel-copy p { margin: 0; color: rgba(255,255,255,.76); letter-spacing: -.015em; }
 
     section {
-      padding: 102px 0;
+      padding: 64px 0;
       border-top: 1px solid var(--line);
     }
     .section-head {
       display: grid;
       grid-template-columns: 180px minmax(0, 1fr);
-      gap: 34px;
-      margin-bottom: 50px;
+      gap: 32px;
+      margin-bottom: 48px;
       align-items: start;
     }
     .section-index {
-      padding-top: 10px;
+      padding-top: 8px;
       color: var(--blue);
       font-size: .88rem;
       font-weight: 680;
@@ -244,7 +253,7 @@
     }
     h2 {
       max-width: 790px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       font-size: clamp(2.45rem, 5vw, 4.65rem);
       font-weight: 700;
       line-height: 1;
@@ -263,11 +272,11 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 16px;
-      margin-left: 214px;
+      margin-left: 64px;
     }
     .principle {
       min-height: 240px;
-      padding: 26px;
+      padding: 24px;
       border: 1px solid var(--line);
       border-radius: 28px;
       background: var(--surface);
@@ -280,13 +289,13 @@
       display: block;
       width: 38px;
       height: 6px;
-      margin-bottom: 26px;
+      margin-bottom: 24px;
       border-radius: 999px;
       background: var(--tertiary);
     }
     .principle:nth-child(2)::before { background: var(--blue); }
     .principle:nth-child(3)::before { background: var(--orange); }
-    .principle h3 { margin-bottom: 44px; font-size: 1.08rem; font-weight: 670; letter-spacing: -.02em; }
+    .principle h3 { margin-bottom: 40px; font-size: 1.08rem; font-weight: 670; letter-spacing: -.02em; }
     .principle p { margin: 0; color: var(--muted); letter-spacing: -.012em; }
 
     .apps-stage {
@@ -299,7 +308,7 @@
       display: flex;
       min-height: 460px;
       flex-direction: column;
-      padding: 28px;
+      padding: 24px;
       overflow: hidden;
       border: 1px solid rgba(255,255,255,.48);
       border-radius: 32px;
@@ -347,7 +356,7 @@
       align-items: flex-start;
       justify-content: space-between;
       gap: 16px;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
     .app-icon {
       width: 56px;
@@ -365,8 +374,8 @@
     .app-status {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 7px 10px;
+      gap: 8px;
+      padding: 8px 8px;
       border-radius: 999px;
       background: rgba(255,255,255,.94);
       color: #111114;
@@ -390,12 +399,12 @@
       background: #30d158;
       box-shadow: 0 0 0 3px rgba(48,209,88,.22);
     }
-    .policy-arabic p + p { margin-top: 14px; }
-    .policy-arabic ul { margin-top: 14px; }
+    .policy-arabic p + p { margin-top: 12px; }
+    .policy-arabic ul { margin-top: 12px; }
     .app-copy { margin-top: auto; }
     .app-card h3 {
       max-width: 440px;
-      margin: 0 0 10px;
+      margin: 0 0 8px;
       font-size: clamp(1.85rem, 2.6vw, 2.45rem);
       font-weight: 700;
       line-height: 1;
@@ -405,16 +414,16 @@
     .app-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 22px;
+      gap: 8px;
+      margin-top: 20px;
     }
     .app-action {
       display: inline-flex;
-      min-height: 44px;
+      min-height: 48px;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 10px 15px;
+      padding: 8px 16px;
       border: 1px solid rgba(255,255,255,.28);
       border-radius: 999px;
       background: rgba(255,255,255,.16);
@@ -443,20 +452,20 @@
       grid-template-columns: minmax(0, 1fr) auto;
       gap: 40px;
       align-items: end;
-      padding: clamp(32px, 5vw, 58px);
+      padding: clamp(32px, 5vw, 64px);
       overflow: hidden;
       border: 1px solid var(--line);
-      border-radius: 40px;
+      border-radius: 16px;
       background: var(--surface);
       box-shadow: inset 0 1px 0 var(--glass-edge), var(--shadow-sm);
       -webkit-backdrop-filter: blur(26px) saturate(150%);
       backdrop-filter: blur(26px) saturate(150%);
     }
-    .contact-wrap h2 { max-width: 700px; margin-bottom: 14px; }
+    .contact-wrap h2 { max-width: 700px; margin-bottom: 12px; }
     .contact-wrap p { max-width: 640px; margin: 0; color: var(--muted); }
     .contact-note {
       min-width: 230px;
-      padding: 14px 18px;
+      padding: 12px 16px;
       border: 1px solid var(--line);
       border-radius: 999px;
       background: var(--raised);
@@ -470,7 +479,7 @@
       display: flex;
       justify-content: space-between;
       gap: 24px;
-      padding: 30px 0 44px;
+      padding: 32px 0 40px;
       color: var(--muted);
       font-size: .84rem;
     }
@@ -484,7 +493,7 @@
     .footer-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
     .footer-links a:focus-visible { outline: 3px solid color-mix(in srgb, var(--blue) 35%, transparent); outline-offset: 3px; border-radius: 4px; }
 
-    .privacy-page { padding: 26px 0 72px; }
+    .privacy-page { padding: 24px 0 64px; }
     .privacy-topbar {
       display: flex;
       min-height: 54px;
@@ -496,7 +505,7 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      min-height: 44px;
+      min-height: 48px;
       color: var(--blue);
       font-size: .96rem;
       font-weight: 620;
@@ -511,21 +520,21 @@
       margin: 40px auto 0;
       overflow: hidden;
       border: 1px solid var(--line);
-      border-radius: 40px;
+      border-radius: 16px;
       background: var(--surface);
       box-shadow: inset 0 1px 0 var(--glass-edge), var(--shadow-lg);
       -webkit-backdrop-filter: blur(26px) saturate(150%);
       backdrop-filter: blur(26px) saturate(150%);
     }
     .policy-header {
-      padding: clamp(36px, 7vw, 70px);
+      padding: clamp(32px, 7vw, 64px);
       border-bottom: 1px solid var(--line);
       background:
         radial-gradient(circle at 92% 8%, rgba(0, 122, 255, .16), transparent 20rem),
         var(--surface);
     }
     .policy-eyebrow {
-      margin-bottom: 18px;
+      margin-bottom: 16px;
       color: var(--blue);
       font-size: .86rem;
       font-weight: 680;
@@ -533,7 +542,7 @@
     }
     .policy-header h1 {
       max-width: 720px;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
       font-size: clamp(3rem, 7vw, 5.8rem);
       line-height: .94;
     }
@@ -545,18 +554,18 @@
       line-height: 1.55;
       letter-spacing: -.018em;
     }
-    .policy-body { padding: 12px clamp(28px, 7vw, 70px) 52px; }
+    .policy-body { padding: 12px clamp(24px, 7vw, 64px) 48px; }
     .policy-section {
       display: grid;
       grid-template-columns: 160px minmax(0, 1fr);
-      gap: 34px;
-      padding: 34px 0;
+      gap: 32px;
+      padding: 32px 0;
       border-top: 0;
       border-bottom: 1px solid var(--line);
     }
     .policy-section:last-child { border-bottom: 0; }
     .policy-section h2 {
-      margin: 2px 0 0;
+      margin: 0px 0 0;
       font-size: 1rem;
       font-weight: 680;
       line-height: 1.4;
@@ -564,7 +573,7 @@
     }
     .policy-section p,
     .policy-section ul { margin: 0; color: var(--muted); }
-    .policy-section p + p { margin-top: 14px; }
+    .policy-section p + p { margin-top: 12px; }
     .policy-section ul { padding-left: 1.15rem; }
     .policy-section li { padding-left: .25rem; }
     .policy-section li + li { margin-top: 12px; }
@@ -577,7 +586,7 @@
     }
 
     @media (max-width: 860px) {
-      .hero { min-height: auto; grid-template-columns: 1fr; gap: 48px; padding-top: 54px; }
+      .hero { min-height: auto; grid-template-columns: 1fr; gap: 48px; padding-top: 48px; }
       .signal-panel { min-height: 370px; }
       .section-head { grid-template-columns: 1fr; gap: 8px; }
       .section-index { padding-top: 0; }
@@ -592,7 +601,7 @@
     @media (max-width: 560px) {
       body { background: var(--canvas); }
       .page { width: min(100% - 30px, 1180px); }
-      .hero { gap: 38px; padding: 38px 0 60px; }
+      .hero { gap: 40px; padding: 40px 0 64px; }
       h1 { font-size: clamp(3.45rem, 18vw, 5rem); }
       .intro { font-size: 1.08rem; }
       .hero-actions { align-items: stretch; flex-direction: column; }
@@ -602,26 +611,26 @@
       .orbit.two { right: -34px; }
       .orbit.three { right: 21px; }
       .panel-copy { inset: auto 28px 28px; }
-      section { padding: 74px 0; }
+      section { padding: 64px 0; }
       .section-head { margin-bottom: 32px; }
       h2 { font-size: clamp(2.45rem, 12vw, 3.55rem); }
       .about-grid { grid-template-columns: 1fr; }
       .principle:last-child { grid-column: auto; }
       .principle { min-height: 0; padding: 24px; border-radius: 24px; }
       .principle h3 { margin-bottom: 24px; }
-      .app-card { min-height: 390px; padding: 28px; border-radius: 30px; }
+      .app-card { min-height: 390px; padding: 24px; border-radius: 16px; }
       .app-actions { flex-direction: column; align-items: stretch; }
       .app-action { width: 100%; }
-      .contact-wrap { padding: 28px; border-radius: 30px; }
+      .contact-wrap { padding: 24px; border-radius: 16px; }
       .contact-note { min-width: 0; width: 100%; }
-      footer { flex-direction: column; gap: 7px; }
-      .privacy-page { padding-top: 18px; }
+      footer { flex-direction: column; gap: 8px; }
+      .privacy-page { padding-top: 16px; }
       .privacy-topbar { align-items: flex-start; flex-direction: column; gap: 4px; }
-      .policy-sheet { margin-top: 26px; border-radius: 30px; }
-      .policy-header { padding: 34px 26px 36px; }
+      .policy-sheet { margin-top: 24px; border-radius: 16px; }
+      .policy-header { padding: 32px 24px 32px; }
       .policy-header h1 { font-size: clamp(3rem, 15vw, 4.3rem); }
-      .policy-body { padding: 8px 26px 28px; }
-      .policy-section { grid-template-columns: 1fr; gap: 12px; padding: 28px 0; }
+      .policy-body { padding: 8px 24px 24px; }
+      .policy-section { grid-template-columns: 1fr; gap: 12px; padding: 24px 0; }
     }
 
     @media (prefers-reduced-motion: reduce) {
