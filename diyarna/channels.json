@@ -5,6 +5,10 @@
  "notes": "Bundled fallback catalog v4: 136 verified official free TV channels (131 + 5 added Dec 13, 2026: BBC News Arabic, Palestine Today, mfm TV, Mosaique FM TV, Voice of Lebanon TV; each stream re-tested twice from US egress). Held OFF entries carry hold_reason (geo/403/404/cleartext/token/editorial incl. Al-Manar, RT Arabic, i24 Arabic pending Belal editorial decision). Remote refresh: set FreeCatalog.REMOTE_URL; per-channel enabled:false or top-level disabled_ids is the kill-switch. Official free streams only; token-gated/paid excluded. Dec 22, 2026: MBC Pro Sports 2 added HELD OFF (stream dead from US egress, rights not official-free — Shahid VIP Sports paid/MENA-only); enabled count stays 136. Dec 22, 2026: Alkass One + Sharjah Sport resolver rights review — both HELD OFF, terms prohibit third-party redistribution/automated extraction without written permission; no resolver built, enabled count unchanged 136. Dec 23, 2026 code12: remote catalog ON (GitHub Pages, full stream links, bundled fallback); 33 dead/geo-blocked hidden via disabled_ids after segment-level probe (Roya fast.kwikmotion 403 family, Kuwait TV mangomolo token, Al Jazeera Documentary, Yemen TV / radio failures); daily health check auto-hides after 2 consecutive failures, re-enables on recovery.",
  "remote_url": "https://albadanibelal.github.io/belal-apps/diyarna/channels.json",
  "disabled_ids": [
+  "aghani-aghani",
+  "al-ghad",
+  "al-iraqia",
+  "al-mashhad",
   "aljazeera-documentary",
   "ktv-alqurain",
   "ktv-arabe",
@@ -37,6 +41,8 @@
   "roya-set-el-nakhat",
   "roya-sport",
   "roya-watan-ala-watar",
+  "sahel-tv",
+  "syria-tv",
   "yemen-tv"
  ],
  "channels": [
@@ -3516,5 +3522,5 @@
    "hold_reason": "Terms prohibit distribution/automated extraction without written permission — OFF pending written permission"
   }
  ],
- "health_checked": "2026-12-24"
+ "health_checked": "2026-12-25"
 }

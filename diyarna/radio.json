@@ -6,7 +6,8 @@
  "remote_url": "https://albadanibelal.github.io/belal-apps/diyarna/radio.json",
  "disabled_ids": [
   "r-bahrain-quran",
-  "r-nogoum-fm"
+  "r-nogoum-fm",
+  "r-sawt-el-farah"
  ],
  "channels": [
   {
@@ -2252,5 +2253,5 @@
    "hold_reason": "Origin returns 522 Dec 13, 2026 — held OFF until stream recovers"
   }
  ],
- "health_checked": "2026-12-24"
+ "health_checked": "2026-12-25"
 }
