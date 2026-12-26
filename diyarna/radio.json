@@ -5,9 +5,8 @@
  "notes": "86 verified official free Arab radio stations (66 + additions Dec 13, 2026: Algeria 7, Tunisia state 7, IFM, Mosaique Tounsi/DJ, Medina FM Tarab, Radio Mauritanie, Farah FM; each re-tested twice from US egress). Held OFF entries carry hold_reason (incl. Radio Damascus origin 522). Official streams only. Dec 23, 2026 code12: remote catalog ON (GitHub Pages, full stream links, bundled fallback); 2 dead/geo-blocked hidden via disabled_ids after segment-level probe (Roya fast.kwikmotion 403 family, Kuwait TV mangomolo token, Al Jazeera Documentary, Yemen TV / radio failures); daily health check auto-hides after 2 consecutive failures, re-enables on recovery.",
  "remote_url": "https://albadanibelal.github.io/belal-apps/diyarna/radio.json",
  "disabled_ids": [
-  "r-bahrain-quran",
-  "r-nogoum-fm",
-  "r-sawt-el-farah"
+  "r-ifm-tn",
+  "r-nogoum-fm"
  ],
  "channels": [
   {
@@ -2253,5 +2252,5 @@
    "hold_reason": "Origin returns 522 Dec 13, 2026 — held OFF until stream recovers"
   }
  ],
- "health_checked": "2026-12-25"
+ "health_checked": "2026-12-26"
 }

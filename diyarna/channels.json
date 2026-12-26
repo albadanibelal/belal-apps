@@ -7,9 +7,9 @@
  "disabled_ids": [
   "aghani-aghani",
   "al-ghad",
-  "al-iraqia",
   "al-mashhad",
   "aljazeera-documentary",
+  "ctv-egypt",
   "ktv-alqurain",
   "ktv-arabe",
   "ktv-ethraa",
@@ -42,7 +42,6 @@
   "roya-sport",
   "roya-watan-ala-watar",
   "sahel-tv",
-  "syria-tv",
   "yemen-tv"
  ],
  "channels": [
@@ -3522,5 +3521,5 @@
    "hold_reason": "Terms prohibit distribution/automated extraction without written permission — OFF pending written permission"
   }
  ],
- "health_checked": "2026-12-25"
+ "health_checked": "2026-12-26"
 }
