@@ -6,6 +6,8 @@
  "remote_url": "https://albadanibelal.github.io/belal-apps/diyarna/channels.json",
  "disabled_ids": [
   "al-ghad",
+  "al-iraqia",
+  "al-iraqia-news",
   "al-mashhad",
   "aljazeera-documentary",
   "ktv-alqurain",
@@ -39,6 +41,7 @@
   "roya-set-el-nakhat",
   "roya-sport",
   "roya-watan-ala-watar",
+  "sahel-tv",
   "yemen-tv"
  ],
  "channels": [
@@ -3518,5 +3521,5 @@
    "hold_reason": "Terms prohibit distribution/automated extraction without written permission — OFF pending written permission"
   }
  ],
- "health_checked": "2026-12-30"
+ "health_checked": "2026-12-31"
 }
