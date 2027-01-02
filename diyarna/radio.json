@@ -6,9 +6,12 @@
  "remote_url": "https://albadanibelal.github.io/belal-apps/diyarna/radio.json",
  "disabled_ids": [
   "r-algeria-chaine1",
+  "r-algeria-el-bahdja",
+  "r-algeria-jil-fm",
   "r-algeria-quran",
-  "r-bahrain-quran",
-  "r-nogoum-fm"
+  "r-nogoum-fm",
+  "r-raya-fm",
+  "r-tunisia-jeunes"
  ],
  "channels": [
   {
@@ -2254,5 +2257,5 @@
    "hold_reason": "Origin returns 522 Dec 13, 2026 — held OFF until stream recovers"
   }
  ],
- "health_checked": "2027-01-01"
+ "health_checked": "2027-01-02"
 }

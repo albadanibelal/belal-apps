@@ -7,9 +7,9 @@
  "disabled_ids": [
   "al-ghad",
   "al-iraqia-news",
-  "al-iraqia-sport",
   "al-mashhad",
   "aljazeera-documentary",
+  "ctv-egypt",
   "ktv-alqurain",
   "ktv-arabe",
   "ktv-ethraa",
@@ -3520,5 +3520,5 @@
    "hold_reason": "Terms prohibit distribution/automated extraction without written permission — OFF pending written permission"
   }
  ],
- "health_checked": "2027-01-01"
+ "health_checked": "2027-01-02"
 }
